@@ -59,10 +59,10 @@ export default function Marketplace() {
         <div className="relative max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
           <div className="grid lg:grid-cols-2 gap-12 items-center">
             <div className="space-y-6 animate-fadeIn">
-              <div className="inline-flex items-center gap-2 px-4 py-1.5 bg-lavender-light border border-lavender rounded-full text-xs font-medium text-primary-light">
+              {/* <div className="inline-flex items-center gap-2 px-4 py-1.5 bg-lavender-light border border-lavender rounded-full text-xs font-medium text-primary-light">
                 <Sparkles size={14} className="text-accent" />
                 Marketplace Freelancer
-              </div>
+              </div> */}
 
               <h1 className="text-4xl sm:text-5xl lg:text-6xl font-extrabold leading-tight text-primary">
                 Apapun Keahlianmu,{" "}
